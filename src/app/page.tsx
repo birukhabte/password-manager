@@ -23,6 +23,11 @@ export default function LandingPage() {
           </Link>
 
           <div className="flex items-center gap-2.5">
+            <Link href="/interview-bank">
+              <Button variant="ghost" size="sm">
+                Interview Bank
+              </Button>
+            </Link>
             {isAuthenticated ? (
               <Link href={isUnlocked ? "/dashboard" : "/unlock"}>
                 <Button size="sm">
